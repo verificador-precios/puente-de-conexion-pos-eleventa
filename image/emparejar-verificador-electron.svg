@@ -43,5 +43,4 @@
 <text x="80" y="2377" class="ink body">En el Verificador: Configuración › Conexión rápida ›</text>
 <text x="80" y="2421" class="ink body">Usar cámara para escanear el QR.</text>
 <text x="80" y="2470" class="ink body"><tspan fill="#137c66" font-weight="700">Resultado:</tspan> El navegador abrirá el Verificador ya emparejado.</text>
-<text x="600" y="2577" text-anchor="middle" class="muted" font-size="23">Escanea el QR que aparece en tu propia app Electron.</text>
 </svg>
