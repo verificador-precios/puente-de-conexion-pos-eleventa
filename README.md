@@ -69,6 +69,8 @@ Al abrirse, el sistema busca automáticamente la instalación predeterminada de 
 
 ## Emparejar Verificador de Precios con su POS
 
+[Ver infografía](image/emparejar-verificador-electron.svg)
+
 ### Configurar la URL de Verificador de Precios
 
 
