@@ -8,8 +8,14 @@ Instale esta aplicación en el equipo donde está instalado eleventa®.
 
 El sistema consulta la información del punto de venta sin interrumpir su operación.
 
+<p align="center">
+    <a href="https://apps.microsoft.com/detail/9pp30mffl6gr?ocid=webpdpshare">
+        <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Obtener eleventa puente de conexión POS en Microsoft Store">
+    </a>
+</p>
+
 <h3 align="center">
-    <a href="https://github.com/verificador-precios/puente-de-conexion-pos-eleventa/releases/latest">⬇️ Descargar última versión</a>
+    <a href="https://github.com/verificador-precios/puente-de-conexion-pos-eleventa/releases/latest">⬇️ Descargar instalador desde GitHub</a>
 </h3>
 
 <p align="center">
@@ -35,9 +41,10 @@ Complete estos pasos para instalar y conectar el sistema.
 
 ### 1. Descargar e instalar
 
-1. Descargue la [versión más reciente](https://github.com/verificador-precios/puente-de-conexion-pos-eleventa/releases).
-2. Abra el instalador y siga sus indicaciones.
-3. Al finalizar, abra **eleventa puente de conexión POS**.
+1. Abra la [ficha de la aplicación en Microsoft Store](https://apps.microsoft.com/detail/9pp30mffl6gr?ocid=webpdpshare) e instálela en el equipo donde está instalado eleventa®.
+2. Al finalizar, abra **eleventa puente de conexión POS**.
+
+Para instalarla manualmente, descargue el [instalador más reciente de GitHub](https://github.com/verificador-precios/puente-de-conexion-pos-eleventa/releases/latest), ejecútelo y siga sus indicaciones.
 
 <p align="center">
     <img src="https://res.cloudinary.com/verificador-precios/image/upload/v1794345664/eleventa-installer-1.png?v=7" width="450" alt="Instalador de eleventa puente de conexión POS en Windows">
